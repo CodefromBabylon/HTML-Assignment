@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Demonstration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>CSS Box Model & Styling</h1>
+        <nav>
+            <ul>
+                <li><a href="#box-model">Box Model</a></li>
+                <li><a href="#text-styling">Text Styling</a></li>
+                <li><a href="#layout">Layout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Understanding CSS Fundamentals</h2>
+            <p>This page demonstrates core CSS concepts including the Box Model, text styling, and layout techniques.</p>
+        </section>
+
+        <section id="box-model">
+            <h2>The CSS Box Model</h2>
+            <p>Every element in web design is a rectangular box with content, padding, border, and margin.</p>
+            
+            <div class="box-model-container">
+                <div class="box-model-demo">
+                    <div class="margin">
+                        <div class="border">
+                            <div class="padding">
+                                <div class="content">
+                                    Content
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="box-model-explanation">
+                    <div class="box-model-item">
+                        <div class="color-swatch content-color"></div>
+                        <p><strong>Content</strong>: The actual content of the box</p>
+                    </div>
+                    <div class="box-model-item">
+                        <div class="color-swatch padding-color"></div>
+                        <p><strong>Padding</strong>: Clears an area around the content</p>
+                    </div>
+                    <div class="box-model-item">
+                        <div class="color-swatch border-color"></div>
+                        <p><strong>Border</strong>: Goes around the padding and content</p>
+                    </div>
+                    <div class="box-model-item">
+                        <div class="color-swatch margin-color"></div>
+                        <p><strong>Margin</strong>: Creates space between elements</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="examples">
+            <h2>Box Model in Practice</h2>
+            <div class="example-container">
+                <div class="example-box default-box">
+                    <h3>Default Box</h3>
+                    <p>No padding, margin, or border specified</p>
+                </div>
+                
+                <div class="example-box padding-box">
+                    <h3>With Padding</h3>
+                    <p>Padding: 20px on all sides</p>
+                </div>
+                
+                <div class="example-box border-box">
+                    <h3>With Border</h3>
+                    <p>Border: 5px solid #3498db</p>
+                </div>
+                
+                <div class="example-box margin-box">
+                    <h3>With Margin</h3>
+                    <p>Margin: 20px on all sides</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="text-styling">
+            <h2>Text Styling Examples</h2>
+            <div class="text-examples">
+                <div class="text-sample">
+                    <h3 class="styled-heading">Styled Heading</h3>
+                    <p class="intro-text">This is introductory text with increased line height for better readability.</p>
+                    <p class="highlighted">This text is highlighted with a different background color.</p>
+                    <p class="custom-font">This text uses a custom font stack.</p>
+                </div>
+                
+                <div class="button-container">
+                    <button class="btn primary">Primary Button</button>
+                    <button class="btn secondary">Secondary Button</button>
+                    <button class="btn outline">Outline Button</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="layout">
+            <h2>Layout Techniques</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Card 1</h3>
+                    <p>This is a card element with consistent padding and margin.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 2</h3>
+                    <p>This is a card element with consistent padding and margin.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 3</h3>
+                    <p>This is a card element with consistent padding and margin.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CSS Box Model Demonstration &copy; 2023</p>
+    </footer>
+</body>
+</html>
