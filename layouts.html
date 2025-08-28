@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout with Flexbox & Grid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">LayoutMaster</div>
+        <p>Responsive Design with Flexbox & Grid</p>
+    </header>
+
+    <!-- Navigation - Flexbox -->
+    <nav>
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="#"><i class="fas fa-th"></i> Services</a></li>
+                <li><a href="#"><i class="fas fa-image"></i> Portfolio</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Container - CSS Grid -->
+    <div class="container">
+        <div class="main-grid">
+            <!-- Left Sidebar -->
+            <aside class="sidebar left-sidebar">
+                <h2>Categories</h2>
+                <ul>
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">Development</a></li>
+                    <li><a href="#">Graphic Design</a></li>
+                    <li><a href="#">UX/UI</a></li>
+                    <li><a href="#">Marketing</a></li>
+                </ul>
+                
+                <h2>Newsletter</h2>
+                <p>Subscribe to our newsletter for updates.</p>
+                <form>
+                    <input type="email" placeholder="Your email" style="width: 100%; padding: 0.5rem; margin: 0.5rem 0; border: 1px solid #ddd; border-radius: 4px;">
+                    <button class="btn" style="width: 100%;">Subscribe</button>
+                </form>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <h2>Welcome to Our Responsive Layout Demo</h2>
+                <p>This page demonstrates the use of CSS Flexbox and Grid to create a responsive layout that adapts to different screen sizes. Resize your browser to see how the layout changes!</p>
+                
+                <!-- Card Grid - CSS Grid -->
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-img">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Web Design</h3>
+                            <p>Creating beautiful and functional websites with modern design principles.</p>
+                            <a href="#" class="btn">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-img">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Mobile Development</h3>
+                            <p>Building responsive mobile applications that work across all devices.</p>
+                            <a href="#" class="btn">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-img">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Digital Marketing</h3>
+                            <p>Increasing your online presence with targeted marketing strategies.</p>
+                            <a href="#" class="btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <p>Our approach combines creativity with technical expertise to deliver outstanding results for our clients. We specialize in creating user-friendly interfaces that enhance the user experience.</p>
+            </main>
+
+            <!-- Right Sidebar -->
+            <aside class="sidebar right-sidebar">
+                <h2>Upcoming Events</h2>
+                <div class="event">
+                    <h3>Web Design Workshop</h3>
+                    <p><i class="far fa-calendar"></i> June 15, 2023</p>
+                    <p><i class="far fa-clock"></i> 10:00 AM - 4:00 PM</p>
+                    <a href="#" class="btn">Register</a>
+                </div>
+                
+                <div class="event" style="margin-top: 1.5rem;">
+                    <h3>UX Conference</h3>
+                    <p><i class="far fa-calendar"></i> July 22, 2023</p>
+                    <p><i class="far fa-clock"></i> 9:00 AM - 5:00 PM</p>
+                    <a href="#" class="btn">Register</a>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Testimonials Section - Flexbox -->
+        <section class="testimonials">
+            <h2 class="text-center">What Our Clients Say</h2>
+            <div class="testimonial-container">
+                <div class="testimonial">
+                    <p class="testimonial-text">"The team delivered an outstanding website that exceeded our expectations. The responsive design works perfectly on all devices."</p>
+                    <p class="testimonial-author">- Sarah Johnson, CEO of TechSolutions</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"Their attention to detail and creative approach resulted in a significant increase in our online engagement and sales."</p>
+                    <p class="testimonial-author">- Michael Chen, Marketing Director</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"The mobile app they developed for us has received fantastic feedback from our users. The interface is intuitive and beautiful."</p>
+                    <p class="testimonial-author">- Emily Rodriguez, Product Manager</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer - Flexbox -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>We are a creative team dedicated to building beautiful, functional websites and applications that help businesses grow.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Nairobi, Kenya</p>
+                <p><i class="fas fa-phone"></i> (+254) 7123-45678</p>
+                <p><i class="fas fa-envelope"></i> info@layoutmaster.com</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <p>Stay connected with us on social media:</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 LayoutMaster. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle functionality
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
